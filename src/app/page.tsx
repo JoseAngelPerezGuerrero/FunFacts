@@ -49,6 +49,9 @@ export default function Home() {
           >
             Read our docs
           </a>
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+          <a href="/history">History</a>
         </div>
       </main>
       <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
